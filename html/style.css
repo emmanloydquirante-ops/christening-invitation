@@ -1,0 +1,11 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+
+    background: url('dfeb5777-76e4-42be-bdb9-199a0f9d3ee7.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color:#333;
+    line-height:1.6;
+}
